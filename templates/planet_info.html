@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+        <html lang="ru">
+        <head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Информация о планете</title>
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+          <link rel="stylesheet" href="{url_for('static', filename='css/style.css')}">
+        </head>
+        <body>
+          <div class="container">
+            <div class="row mt-5">
+              <div class="col-md-6 offset-md-3">
+                <h1 class="text-center mt-5 mb-5">Информация о планете</h1>
+                <div class="card">
+                  <div class="card-body">
+                    <h4 class="card-title"><b>Название планеты:</b> {name}</h4>
+                    <p class="card-text"><b>Расстояние от Солнца:</b>  {distance_from_sun}</p>
+                    <p class="card-text"><b>Диаметр:</b>  {diameter}</p>
+                    <p class="card-text"><b>Масса:</b>  {mass}</p>
+                    <p class="card-text"><b>Состав атмосферы:</b>  {atmosphere_composition}</p>
+                    <p class="card-text"><b>Уникальные особенности:</b>  {unique_features}</p>
+                    <p class="card-text"><b>Геологическая активность:</b>  {geological_activity}</p>
+                    <p class="card-text"><b>Спутники:</b>  {satellites}</p>
+                    <p class="card-text"><b>Климат и погода:</b>  {climate_and_weather}</p>
+                    <a href="/" class="btn btn-light">Назад к списку планет</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </body>
+        </html>
